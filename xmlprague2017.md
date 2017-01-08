@@ -21,8 +21,19 @@ Martin Kraetke, le-tex
 
 Configurable libraries and front-end scripts for converting docx, including OMML formulas, to XML+MathML and to convert XML+MathML to LaTeX.
 
+---
+
 ### XProc pipelines at the heart of WebApps
 
 Achim Berndzen, &lt;xml-project />
 
 XRX (XForms-REST-XQuery) is a well established design pattern for WebApps in an XML environment. In my talk I will show a complex WebApp heavily using XProc pipelines and discuss the reasons for using XProc as a replacement for XQuery.
+
+---
+
+### Your title
+
+Your name, your company
+
+A short note, what you will show to us.
+

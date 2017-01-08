@@ -8,7 +8,7 @@ After that developers will present their projects in short talks (about 15 minut
 
 At we end we will have an “ask your expert” round where you can talk with the presenters and can get hints how to use XProc in your projects.
 
-This event is organised by Gerrit Imsieke and [Achim Berndzen](mailto:achim.berndzen@xml-project.com). Please contact us if you have any question.
+This event is organised by [Gerrit Imsieke](mailto:gerrit.imsieke@le-tex.de) and [Achim Berndzen](mailto:achim.berndzen@xml-project.com). Please contact us if you have any question or suggestion.
 ___
 
 ## Preliminary list of talks:
@@ -38,4 +38,3 @@ XRX (XForms-REST-XQuery) is a well established design pattern for WebApps in an 
 Your name, your company
 
 A short note, what you will show to us.
-

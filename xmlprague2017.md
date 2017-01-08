@@ -1,9 +1,27 @@
-An unordered list of people who agreed to give short (~ 15 mins) demonstrations of their XProc projects.
+# XProc showroom: Cool things done with XProc
 
-## Create LaTeX from docx or XML
+XProc is said to have a problematic learning curve even for people familiar with XSLT or XQuery. The XProc showroom at XML Prague 2017 will prove this effort is worth it by presenting solutions developed using this technology.
+
+As a kickoff we will give a short introduction discussing the classical “publishing pipeline”, often used to motivate the use of XProc.
+
+After that developers will present their projects in short talks (about 15 minutes). They will tell you how XProc is used in their projects and give you insights why it is the right tool for their tasks. The projects will cover a wide range of XML use cases, such as single source publishing, EPUB production, digital humanities, or creation of static web sites.
+
+At we end we will have an “ask your expert” round where you can talk with the presenters and can get hints how to use XProc in your projects.
+___
+
+## Preliminary list of talks:
+
+Here is an unordered list of people who agreed to give short (~ 15 mins) demonstrations of their XProc projects.
+
+### Create LaTeX from docx or XML
 
 Martin Kraetke, le-tex
 
 [xml2tex](https://github.com/transpect/xml2tex/)/[mml2tex](https://github.com/transpect/mml2tex/)/[docx2tex](https://github.com/transpect/docx2tex)
 
 Configurable libraries and front-end scripts for converting docx, including OMML formulas, to XML+MathML and to convert XML+MathML to LaTeX.
+
+### XProc in WebApps
+
+Achim Berndzen, &lt;xml-project />
+

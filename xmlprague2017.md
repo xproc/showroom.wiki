@@ -7,6 +7,8 @@ As a kickoff we will give a short introduction discussing the classical “publi
 After that developers will present their projects in short talks (about 15 minutes). They will tell you how XProc is used in their projects and give you insights why it is the right tool for their tasks. The projects will cover a wide range of XML use cases, such as single source publishing, EPUB production, digital humanities, or creation of static web sites.
 
 At we end we will have an “ask your expert” round where you can talk with the presenters and can get hints how to use XProc in your projects.
+
+This event is organised by Gerrit Imsieke and [Achim Berndzen](mailto:achim.berndzen@xml-project.com). Please contact us if you have any question.
 ___
 
 ## Preliminary list of talks:

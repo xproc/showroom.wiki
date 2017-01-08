@@ -33,6 +33,12 @@ XRX (XForms-REST-XQuery) is a well established design pattern for WebApps in an 
 
 ---
 
+### The Wolfenbüttel emblem2rdf pipeline (working title)
+
+David Maus, maus@hab.de
+
+The Herzog August Bibliothek Wolfenbüttel, a library and institute for research on the medieval and early modern periods, discovered XProc as a valuable tool for XML-oriented data processing. In my talk I'll show how we use XProc to publish descriptions of early modern emblems and emblem books as linked open data.
+
 ### Your title
 
 Your name, your company

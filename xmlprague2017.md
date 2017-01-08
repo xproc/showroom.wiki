@@ -1,6 +1,6 @@
 # XProc showroom: Cool things done with XProc
 
-XProc is said to have a problematic learning curve even for people familiar with XSLT or XQuery. The XProc showroom at XML Prague 2017 will prove this effort is worth it by presenting solutions developed using this technology.
+XProc is said to have a problematic learning curve even for people familiar with XSLT or XQuery. The XProc showroom at XML Prague 2017's Unconference Day will prove this effort is worth it by presenting solutions developed using this technology.
 
 As a kickoff we will give a short introduction discussing the classical “publishing pipeline”, often used to motivate the use of XProc.
 

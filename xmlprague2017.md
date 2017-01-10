@@ -51,3 +51,10 @@ A neat trick in working with these sets is creating a "XML container", transform
 
 The talk will show the principles of all this: what is a XML container, how does XProc help here. 
 
+---
+
+### Your title
+
+Your name, your company
+
+A short note, what you will show to us.

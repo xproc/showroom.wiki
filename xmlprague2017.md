@@ -41,8 +41,13 @@ The Herzog August Bibliothek Wolfenbüttel, a library and institute for research
 
 ---
 
-### Your title
+### XProc and Containers to the rescue
 
-Your name, your company
+Erik Siegel, Xatapult
 
-A short note, what you will show to us.
+In my line of work I often have to transform complex _sets_ of XML files, that usually come bundled in a zip file. For instance Microsoft Word or Excel files but als various custom formats. The output of such a transformation is often another zip file with equally complex XML.
+
+A neat trick in working with these sets is creating a "XML container", transform this and write the container back. XProc makes this easy by being able to standardize important parts of the processing chain into nice little self-contained custom steps.
+
+The talk will show the principles of all this: what is a XML container, how does XProc help here. 
+

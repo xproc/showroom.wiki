@@ -53,6 +53,16 @@ The talk will show the principles of all this: what is a XML container, how does
 
 ---
 
+### An EPUB production pipeline
+
+Romain Deltour, DAISY Consortium
+
+The DAISY Pipeline is an open source framework for XProc-based document conversion pipelines, used by members of the DAISY Consortium to produce accessible content –notably EPUB publications– for the blind and visually impaired.
+
+The presentation will briefly describe the architectural approach, demo the tool, and give a couple generic tips and tricks.
+
+---
+
 ### Your title
 
 Your name, your company

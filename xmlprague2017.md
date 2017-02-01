@@ -63,6 +63,15 @@ The presentation will briefly describe the architectural approach, demo the tool
 
 ---
 
+### Font Subsetter
+
+Fränze Gramsch, le-tex 
+
+A pipeline that is based on [fonttools](https://github.com/fonttools/fonttools), a Python library that is called by `p:exec`, and the transpect [CSS parser](https://github.com/transpect/css-tools/blob/master/xpl/css.xpl). It will process an HTML input, parse `@font-face` declarations in the associated CSS, analyze which character is supposed to be rendered with which font, filter the glyph lists of the referenced fonts, and create custom fonts that will be referenced in a patched CSS. Fränze will demonstrate a front-end pipeline that extracts a compound HTML from an existing EPUB first and write back the same EPUB, only with subset fonts. 
+
+---
+
+
 ### Your title
 
 Your name, your company

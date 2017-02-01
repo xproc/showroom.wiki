@@ -25,6 +25,17 @@ Configurable libraries and front-end scripts for converting docx, including OMML
 
 ---
 
+### A Javadoc for XProc Pipelines
+
+Martin Kraetke, le-tex
+
+[transpect.io](http://transpect.github.io/)
+[GitHub](https://github.com/transpect/transpect.github.io)
+
+This project shows how to take advantage of XProc's `p:documentation` tag to generate a documentation from XProc pipelines.
+
+---
+
 ### XProc pipelines at the heart of WebApps
 
 Achim Berndzen, &lt;xml-project />

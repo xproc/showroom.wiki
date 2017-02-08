@@ -82,6 +82,15 @@ A pipeline that is based on [fonttools](https://github.com/fonttools/fonttools),
 
 ---
 
+### Managing dependencies with XProc
+
+Norman Walsh
+
+I've got a pipeline and some extensions that manage dependencies (a la Make)
+in XProc. I'll run through those and waffle on a bit.
+
+---
+
 
 ### Your title
 

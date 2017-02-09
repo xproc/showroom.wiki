@@ -11,9 +11,9 @@ At we end we will have an “ask your expert” round where you can talk with th
 This event is organised by [Gerrit Imsieke](mailto:gerrit.imsieke@le-tex.de) and [Achim Berndzen](mailto:achim.berndzen@xml-project.com). Please contact us if you want to submit a project presentation proposal or if you have any other questions or suggestions.
 ___
 
-## Preliminary list of talks:
+## List of talks:
 
-Here is an unordered list of people who agreed to give short (~ 15 mins) demonstrations of their XProc projects.
+---
 
 ### Create LaTeX from docx or XML
 

@@ -103,14 +103,5 @@ This project shows how to take advantage of XProc's `p:documentation` tag to gen
 
 Norman Walsh
 
-I've got a pipeline and some extensions that manage dependencies (a la Make)
+I've got a [pipeline and some extensions](https://github.com/ndw/xml-prague-xproc-showroom-2017) that manage dependencies (a la Make)
 in XProc. I'll run through those and waffle on a bit.
-
----
-
-
-### Your title
-
-Your name, your company
-
-A short note, what you will show to us.

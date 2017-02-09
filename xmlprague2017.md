@@ -2,7 +2,7 @@
 
 XProc is said to have a problematic learning curve even for people familiar with XSLT or XQuery. The XProc showroom at XML Prague 2017's Unconference Day will prove this effort is worth it by presenting solutions developed using this technology.
 
-As a kickoff we will give a short introduction discussing the classical “publishing pipeline”, often used to motivate the use of XProc.
+As a kickoff we will give a short introduction discussing the classical “[publishing pipeline](https://www.w3.org/TR/xproc/#ex1-abbr)”, often used to motivate the use of XProc.
 
 After that developers will present their projects in short talks (about 15 minutes). They will tell you how XProc is used in their projects and give you insights why it is the right tool for their tasks. The projects will cover a wide range of XML use cases, such as single source publishing, EPUB production, digital humanities, or creation of static web sites.
 
@@ -25,33 +25,6 @@ Configurable libraries and front-end scripts for converting docx, including OMML
 
 ---
 
-### A Javadoc for XProc Pipelines
-
-Martin Kraetke, le-tex
-
-[transpect.io](http://transpect.github.io/)
-[GitHub](https://github.com/transpect/transpect.github.io)
-
-This project shows how to take advantage of XProc's `p:documentation` tag to generate a documentation from XProc pipelines.
-
----
-
-### XProc pipelines at the heart of WebApps
-
-Achim Berndzen, &lt;xml-project />
-
-XRX (XForms-REST-XQuery) is a well established design pattern for WebApps in an XML environment. In my talk I will show a complex WebApp heavily using XProc pipelines and discuss the reasons for using XProc as a replacement for XQuery.
-
----
-
-### The Wolfenbüttel emblem2rdf pipeline (working title)
-
-David Maus, Herzog August Bibliothek Wolfenbüttel
-
-The Herzog August Bibliothek Wolfenbüttel, a library and institute for research on the medieval and early modern periods, discovered XProc as a valuable tool for XML-oriented data processing. In my talk I'll show how we use XProc to publish descriptions of early modern emblems and emblem books as linked open data.
-
----
-
 ### XProc and Containers to the rescue
 
 Erik Siegel, Xatapult
@@ -63,6 +36,7 @@ A neat trick in working with these sets is creating a "XML container", transform
 The talk will show the principles of all this: what is a XML container, how does XProc help here. 
 
 ---
+
 
 ### An EPUB production pipeline
 
@@ -79,6 +53,47 @@ The presentation will briefly describe the architectural approach, demo the tool
 Fränze Gramsch, le-tex 
 
 A pipeline that is based on [fonttools](https://github.com/fonttools/fonttools), a Python library that is called by `p:exec`, and the transpect [CSS parser](https://github.com/transpect/css-tools/blob/master/xpl/css.xpl). It will process an HTML input, parse `@font-face` declarations in the associated CSS, analyze which character is supposed to be rendered with which font, filter the glyph lists of the referenced fonts, and create custom fonts that will be referenced in a patched CSS. Fränze will demonstrate a front-end pipeline that extracts a compound HTML from an existing EPUB first and write back the same EPUB, only with subset fonts. 
+
+---
+
+### docx and IDML synthesis
+
+Maren Pufe, le-tex 
+
+Maren will demonstrate two pipelines: The first converts BITS to docx, the second TEI to IDML.
+
+The building blocks, [hub2docx-lib](https://github.com/transpect/hub2docx-lib) and [xml2idml](https://github.com/transpect/xml2idml), are available on Github.
+
+---
+
+`p:break`
+
+---
+
+### The Wolfenbüttel emblem2rdf pipeline (working title)
+
+David Maus, Herzog August Bibliothek Wolfenbüttel
+
+The Herzog August Bibliothek Wolfenbüttel, a library and institute for research on the medieval and early modern periods, discovered XProc as a valuable tool for XML-oriented data processing. In my talk I'll show how we use XProc to publish descriptions of early modern emblems and emblem books as linked open data.
+
+---
+
+### XProc pipelines at the heart of WebApps
+
+Achim Berndzen, &lt;xml-project />
+
+XRX (XForms-REST-XQuery) is a well established design pattern for WebApps in an XML environment. In my talk I will show a complex WebApp heavily using XProc pipelines and discuss the reasons for using XProc as a replacement for XQuery.
+
+---
+
+### A Javadoc for XProc Pipelines
+
+Martin Kraetke, le-tex
+
+[transpect.io](http://transpect.github.io/)
+[GitHub](https://github.com/transpect/transpect.github.io)
+
+This project shows how to take advantage of XProc's `p:documentation` tag to generate a documentation from XProc pipelines.
 
 ---
 

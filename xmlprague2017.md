@@ -1,3 +1,8 @@
+>The XProc showroom was held at XML Prague 2017's Unconference day. We end up seeing some great examples of how to do cool things with XProc.
+>The organiser would like to thank all speakers and attendees.
+>
+>Hopefully Prague 2017 was just the start of more XProc showrooms in the future! 
+
 # XProc showroom: Cool things done with XProc
 
 XProc is said to have a problematic learning curve even for people familiar with XSLT or XQuery. The XProc showroom at XML Prague 2017's Unconference Day will prove this effort is worth it by presenting solutions developed using this technology.
